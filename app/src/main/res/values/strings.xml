@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OTG Monitor</string>
+    <string name="header_title">OTG Power Monitor</string>
+    <string name="header_subtitle">Pemantau Arus Baterai &amp; Estimasi Output OTG</string>
+
+    <string name="warning_title">PERINGATAN KEAMANAN!</string>
+    <string name="warning_message_format">Baterai pengirim di %1$d%% (batas %2$d%%) dan arus OTG masih aktif (%3$d mA). Segera cabut kabel OTG!</string>
+    <string name="warning_temp_message_format">Suhu baterai mencapai %1$.1f°C (batas %2$d°C)! Segera hentikan pengisian OTG agar baterai tidak overheat.</string>
+    <string name="warning_both_message_format">Baterai rendah (%1$d%%) &amp; suhu tinggi (%2$.1f°C)! Segera cabut kabel OTG sekarang.</string>
+
+    <string name="otg_status_detected">OTG Terdeteksi</string>
+    <string name="otg_status_none">Tidak Ada Perangkat OTG</string>
+    <string name="otg_devices_count_format">%1$d perangkat USB terhubung</string>
+    <string name="otg_devices_none_hint">Colokkan kabel OTG atau perangkat tujuan</string>
+
+    <string name="label_otg_current_title">ESTIMASI ARUS KELUAR OTG</string>
+    <string name="label_otg_power_title">ESTIMASI DAYA OTG</string>
+    <string name="label_otg_voltage_assumption">Asumsi Tegangan Output 5.0 V</string>
+
+    <string name="section_battery_details">DETAIL SENSOR BATERAI</string>
+    <string name="label_total_current">Arus Total Baterai</string>
+    <string name="label_baseline_current">Arus Baseline Idle</string>
+    <string name="label_voltage">Tegangan Internal</string>
+    <string name="label_temperature">Suhu Baterai</string>
+    <string name="label_battery_level">Sisa Baterai</string>
+
+    <string name="baseline_uncalibrated_format">%1$d mA (Belum Kalibrasi)</string>
+    <string name="baseline_calibrated_format">%1$d mA (Terkalibrasi)</string>
+    <string name="raw_sensor_format">Sensor (%3$s): %1$d (%2$s)</string>
+    <string name="raw_sensor_unavailable">Sensor arus tidak tersedia pada perangkat ini</string>
+
+    <string name="section_controls">KALIBRASI &amp; KONTROL</string>
+    <string name="btn_calibrate_baseline">Kalibrasi Baseline (Sebelum OTG Dicolok)</string>
+    <string name="btn_calibrating_format">Mengkalibrasi… (%1$d/3)</string>
+    <string name="btn_hold">Hold (Bekukan)</string>
+    <string name="btn_hold_active">Lanjutkan (Hold)</string>
+    <string name="btn_reset">Reset</string>
+    <string name="calibration_hint_idle">Tekan tombol di atas sebelum mencolokkan OTG untuk merekam arus idle selama 3 detik.</string>
+    <string name="calibration_hint_progress">Mengambil sampel arus idle (%1$d dari 3)… Jangan colok OTG dulu.</string>
+    <string name="calibration_hint_done">Kalibrasi selesai! Baseline tersimpan sebesar %1$d mA. Silakan colokkan OTG.</string>
+
+    <string name="switch_invert_sign_title">Balik Tanda (+/-)</string>
+    <string name="switch_invert_sign_desc">Aktifkan jika tanda arus (+/-) pada sensor HP Anda terbalik</string>
+    <string name="switch_force_ua_title">Mode uA / mA</string>
+    <string name="switch_force_ua_desc">Paksa konversi uA ke mA (÷ 1.000) secara manual</string>
+    <string name="switch_smoothing_title">Filter Penghalus (Rata-rata)</string>
+    <string name="switch_smoothing_desc">Menstabilkan fluktuasi angka sensor arus dengan rata-rata 4 sampel</string>
+    <string name="switch_keep_screen_title">Layar Tetap Menyala</string>
+    <string name="switch_keep_screen_desc">Mencegah layar mati otomatis selama pengujian port OTG</string>
+
+    <string name="label_min_battery_threshold">Batas Minimum Baterai Pengirim</string>
+    <string name="label_max_temp_threshold">Batas Suhu Aman Baterai</string>
+    <string name="threshold_hint">Alarm suara (ToneGenerator) dan peringatan merah aktif otomatis jika baterai ≤ batas minimum atau suhu ≥ batas aman.</string>
+
+    <string name="lcd_brand_tag">USB OTG ANALYZER</string>
+    <string name="lcd_tagline">5V DIGITAL CHARGER METER</string>
+    <string name="lcd_channel_label">1-</string>
+    <string name="lcd_status_active">OUTPUT AKTIF</string>
+    <string name="lcd_status_standby">STANDBY</string>
+    <string name="lcd_status_hold">HOLD • TERKUNCI</string>
+    <string name="lcd_label_load_bars">BEBAN OTG</string>
+    <string name="lcd_label_sender_bars">PENGIRIM</string>
+    <string name="lcd_subrow_format">V-BAT: %1$.2fV  |  SUHU: %2$.1f°C  |  DAYA: %3$.2fW</string>
+    <string name="lcd_session_format">PEAK: %1$d mA  |  TERKIRIM: %2$.1f mAh (%.2f Wh)</string>
+    <string name="lcd_waveform_title">GRAFIK ARUS 60 DETIK (mA)</string>
+    <string name="lcd_port_label">PORT OTG</string>
+    <string name="lcd_voltage_note">Tegangan OTG 5.0V (boost standar) • Tegangan internal baterai tampil di V-BAT</string>
+
+    <string name="diag_ready">Siap cek lubang charger HP target — colokkan OTG</string>
+    <string name="diag_no_load">0.00A — Tidak ada arus masuk (cek kabel OTG / lubang charger HP target)</string>
+    <string name="diag_trickle">Arus rendah (%1$d mA) — Trickle charge / deteksi awal konektor</string>
+    <string name="diag_normal">Pengisian normal (%1$d mA) — Jalur charger HP target merespons baik</string>
+    <string name="diag_high">Arus tinggi (%1$d mA) — Beban pengisian cepat / pantau suhu</string>
+    <string name="diag_drop">Arus turun mendadak ke 0 mA! Periksa konektor/kabel OTG yang longgar</string>
+
+    <string name="format_ma">%1$d mA</string>
+    <string name="format_amps">%1$.2fA</string>
+    <string name="format_otg_volt">%1$.1fV</string>
+    <string name="format_signed_ma">%1$+d mA</string>
+    <string name="format_watt">%1$.2f W</string>
+    <string name="format_volt">%1$.2f V</string>
+    <string name="format_celsius">%1$.1f °C</string>
+    <string name="format_temp_threshold">%1$d°C</string>
+    <string name="format_percent">%1$d%%</string>
+
+    <string name="cd_usb_icon">Ikon status koneksi USB OTG</string>
+    <string name="cd_warning_icon">Ikon peringatan baterai atau suhu</string>
+    <string name="cd_lcd_load_bars">Indikator bar beban arus OTG</string>
+    <string name="cd_lcd_sender_bars">Indikator bar baterai pengirim</string>
+    <string name="cd_waveform_chart">Grafik gelombang arus keluar OTG 60 detik terakhir</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "OTG Monitor",
+  "description": "Pantau arus baterai real-time dan estimasi arus serta daya keluar OTG saat mengisi daya perangkat lain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
